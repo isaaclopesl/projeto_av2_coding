@@ -1,6 +1,6 @@
 # Registro - AV2 Controle de Estoque
 Nome: isaac dos dantos lopes
-Matrí4cula: 56055217
+Matrícula: 56055217
 Curso: Sitemas de informação
 ## 1. Diagnóstico do erro inicial
 
